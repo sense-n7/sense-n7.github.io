@@ -2,7 +2,7 @@
 
 A web page that turns a recording of the word “perception” into a 3D shape. Made for SENSE N°7 at nhow Milano.
 
-The page is one file, `index.html`. It records your voice in the browser and doesn’t upload it. “Send it” opens the share menu of your phone or computer. Posters and videos are made in the browser too. A Content Security Policy blocks connections to other servers.
+The tool is one file, `index.html`. The privacy notes are in `privacy.html`. The page records your voice in the browser and doesn’t upload it. “Share it” turns your voice into a poster, as a picture or a video, made in the browser too. A Content Security Policy blocks connections to other servers.
 
 ## Credits
 
